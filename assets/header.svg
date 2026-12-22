@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="t d">
-  <title id="t">Sharon Elimelech — Full-Stack &amp; AI Engineer</title>
+  <title id="t">Sharon Elimelech — Full-Stack Developer · Third-Year Computer Science Student</title>
   <desc id="d">Building full-stack products with AI inside. Developer at Landly, CS at HIT, Shayetet 13 veteran.</desc>
   <style>
     .mono { font-family: ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; }
@@ -31,7 +31,7 @@
     .c1 { animation-name: type1; } .c2 { animation-name: type2; } .c3 { animation-name: type3; } .c4 { animation-name: type4; }
     @keyframes type1 { 0% { transform: translateX(0); animation-timing-function: steps(43, end); } 9% { transform: translateX(559px); } 100% { transform: translateX(559px); } }
     @keyframes type2 { 0%, 25% { transform: translateX(0); animation-timing-function: steps(47, end); } 34% { transform: translateX(611px); } 100% { transform: translateX(611px); } }
-    @keyframes type3 { 0%, 50% { transform: translateX(0); animation-timing-function: steps(48, end); } 59% { transform: translateX(624px); } 100% { transform: translateX(624px); } }
+    @keyframes type3 { 0%, 50% { transform: translateX(0); animation-timing-function: steps(49, end); } 59% { transform: translateX(637px); } 100% { transform: translateX(637px); } }
     @keyframes type4 { 0%, 75% { transform: translateX(0); animation-timing-function: steps(43, end); } 84% { transform: translateX(559px); } 100% { transform: translateX(559px); } }
     .caret { animation: blink 1s step-end infinite; }
     @keyframes blink { 50% { opacity: 0; } }
@@ -77,7 +77,7 @@
   <!-- name -->
   <text class="display draw fill" x="240" y="122" font-size="66" fill="#F2F2F2" stroke="#F2F2F2" stroke-width="1.2">SHARON</text>
   <text class="display draw" x="252" y="196" font-size="66" fill="none" stroke="#FF2A2A" stroke-width="1.8">ELIMELECH</text>
-  <text class="mono rise" x="244" y="236" font-size="17" letter-spacing="5" fill="#FF2A2A">FULL-STACK &amp; AI ENGINEER</text>
+  <text class="mono rise" x="244" y="236" font-size="17" letter-spacing="5" fill="#FF2A2A">FULL-STACK DEVELOPER · THIRD-YEAR COMPUTER SCIENCE STUDENT</text>
 
   <!-- terminal -->
   <rect x="240" y="262" width="900" height="48" rx="8" fill="#0B0B0B" stroke="#FFFFFF" stroke-opacity="0.07"/>
@@ -87,7 +87,7 @@
       <g class="cover c1"><rect x="290" y="268" width="660" height="36" fill="#0B0B0B"/><rect class="caret" x="292" y="273" width="11" height="24" fill="#FF2A2A"/></g></g>
     <g class="line l2"><text x="290" y="292" textLength="611" lengthAdjust="spacingAndGlyphs">WhatsApp AI agent in production, answering 24/7</text>
       <g class="cover c2"><rect x="290" y="268" width="660" height="36" fill="#0B0B0B"/><rect class="caret" x="292" y="273" width="11" height="24" fill="#FF2A2A"/></g></g>
-    <g class="line l3"><text x="290" y="292" textLength="624" lengthAdjust="spacingAndGlyphs">101,720 exercises, every answer checked by SymPy</text>
+    <g class="line l3"><text x="290" y="292" textLength="637" lengthAdjust="spacingAndGlyphs">200,000+ exercises, every answer checked by SymPy</text>
       <g class="cover c3"><rect x="290" y="268" width="660" height="36" fill="#0B0B0B"/><rect class="caret" x="292" y="273" width="11" height="24" fill="#FF2A2A"/></g></g>
     <g class="line l4"><text x="290" y="292" textLength="559" lengthAdjust="spacingAndGlyphs">developer @ Landly · CS @ HIT · Shayetet 13</text>
       <g class="cover c4"><rect x="290" y="268" width="660" height="36" fill="#0B0B0B"/><rect class="caret" x="292" y="273" width="11" height="24" fill="#FF2A2A"/></g></g>
